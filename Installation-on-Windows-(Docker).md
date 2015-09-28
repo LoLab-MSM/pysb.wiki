@@ -11,6 +11,7 @@ Windows. The Start script will ask you to enter a passphrase - either enter a pa
 or just press enter to leave this blank.
 
 A terminal/command line should appear. Type in the following command:
+
     docker version
 
 You should see a bunch of version numbers appear. This means Docker is now running.
@@ -20,6 +21,7 @@ Further assistance is available on the [Docker documentation](https://docs.docke
 # Step 3: Load the Docker image
 
 You can install the PySB Docker container using the following command:
+
     docker pull lolab/pysb
 
 # Step 4: Start the image
@@ -33,6 +35,7 @@ PySB models and related code. You can change the password in the quotation marks
 # Step 5: Open a web browser
 
 In the command line, first get the IP address of the Docker container by typing the following command. Make a note of the output.
+
     boot2docker ip
 
 Copy the output (e.g. 11.22.33.44) to the clipboard. In your web browser, type in

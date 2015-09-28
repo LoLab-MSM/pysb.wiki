@@ -3,6 +3,7 @@ This guide shows how to install PySB on Linux using [Docker](https://www.docker.
 ## Step 1: Install Docker
 
 If you are using Ubuntu, Docker can be installed using `apt`:
+
     sudo apt-get install docker.io
 
 Other Linux distributions will often have Docker available using their package manager (e.g. `yum`). If in doubt, follow the [Linux installation instructions](https://docs.docker.com/linux/step_one/) on the Docker website.
@@ -14,6 +15,7 @@ Docker usually starts automatically on most Linux installations. If the command 
 # Step 3: Load the Docker image
 
 You can install the PySB Docker container using the following command:
+
     docker pull lolab/pysb
 
 # Step 4: Start the image

@@ -9,15 +9,19 @@ Follow the [Mac installation instructions for Docker](https://docs.docker.com/ma
 Open a terminal (under Applications/Utilities, or use Spotlight to search for 'terminal').
 
 Create a new boot2docker virtual machine (environment):
+
     boot2docker init
 
 Start the new virtual machine:
+
     boot2docker start
 
 Set up the `docker` command:
+
     eval "$(boot2docker shellinit)"
 
 Check the docker command now works:
+
     docker version
 
 Further assistance is available on the [Docker documentation](https://docs.docker.com/installation/mac).
@@ -25,6 +29,7 @@ Further assistance is available on the [Docker documentation](https://docs.docke
 # Step 3: Load the Docker image
 
 You can install the PySB Docker container using the following command:
+
     docker pull lolab/pysb
 
 # Step 4: Start the image
@@ -38,4 +43,5 @@ PySB models and related code. You can change the password in the quotation marks
 # Step 5: Open a web browser
 
 Enter the following on the command line to open your web browser to the correct location:
+
     open https://`boot2docker ip`
